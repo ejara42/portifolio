@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff7300;
+  --color-background: #111111;
+  --color-surface: #1f1f1f;
+  --color-textMain: #ffffff;
+  --color-textMuted: #a0a0a0;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-textMain);
+  }
+}
+
+@utility glass-panel {
+  @apply bg-surface/80 backdrop-blur-md border border-white/5 shadow-xl;
+}
+
